@@ -1,0 +1,13 @@
+# Atual Sistema de Ensino
+
+> Escola particular de Ensino Médio em Sabinópolis (MG), parceira do Sistema Bernoulli, com preparação para o ENEM e os vestibulares. Matrículas 2027 abertas.
+
+- Endereço: Rua Joval Pinho Tavares, 101, Centro, Sabinópolis, MG, 39750-000
+- Recebe alunos de Sabinópolis, Guanhães, Materlândia e Rio Vermelho.
+- Matrículas e visitas: WhatsApp (33) 99975-6768 (Sanio Martins) e (33) 99919-6472 (Helma)
+- Instagram: https://www.instagram.com/atualensino
+
+## Páginas
+
+- [Site](https://atual-ensino.pages.dev/): a escola, alunos da região, fotos, perguntas frequentes e contato
+- [Privacidade](https://atual-ensino.pages.dev/privacidade.html)
